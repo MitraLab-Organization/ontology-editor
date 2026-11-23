@@ -1,0 +1,105 @@
+name: Publish Ontology to BAP-Mouse-Head
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'structures/**'
+      - 'relationships/**'
+      - 'scripts/generate_owl.py'
+
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout ontology-editor
+        uses: actions/checkout@v4
+        with:
+          path: ontology-editor
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Generate OWL files
+        working-directory: ontology-editor
+        run: |
+          python scripts/generate_owl.py -o bap-mousehead.owl
+          python scripts/generate_owl.py --profile webprotege -o bap-mousehead-webprotege.owl
+
+      - name: Commit generated OWL to ontology-editor
+        working-directory: ontology-editor
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add bap-mousehead.owl bap-mousehead-webprotege.owl
+          if git diff --cached --quiet; then
+            echo "No OWL changes to commit"
+          else
+            git commit -m "Regenerate OWL files [automated]"
+            git push
+          fi
+
+      - name: Checkout BAP-Mouse-Head
+        uses: actions/checkout@v4
+        with:
+          repository: MitraLab-Organization/BAP-Mouse-Head
+          ssh-key: ${{ secrets.BAP_MOUSE_HEAD_DEPLOY_KEY }}
+          path: BAP-Mouse-Head
+
+      - name: Update mma-edit.owl
+        run: |
+          cp ontology-editor/bap-mousehead-webprotege.owl BAP-Mouse-Head/src/ontology/mma-edit.owl
+
+      - name: Generate ontology tree JSON
+        working-directory: BAP-Mouse-Head
+        run: |
+          python scripts/owl_to_tree.py --owl src/ontology/mma-edit.owl --output docs/ontology-tree.json
+
+      - name: Determine release tag
+        id: tag
+        run: |
+          TAG="v$(date -u +%Y-%m-%d)"
+          cd BAP-Mouse-Head
+          if git tag -l "$TAG" | grep -q .; then
+            # Append run number if tag already exists today
+            TAG="${TAG}-${{ github.run_number }}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Get structure count
+        id: stats
+        run: |
+          COUNT=$(grep -c '<owl:Class' BAP-Mouse-Head/src/ontology/mma-edit.owl || echo "unknown")
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push to BAP-Mouse-Head
+        working-directory: BAP-Mouse-Head
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/ontology/mma-edit.owl docs/ontology-tree.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            echo "SKIP_TAG=true" >> "$GITHUB_ENV"
+          else
+            git commit -m "Update ontology from ontology-editor (${{ steps.tag.outputs.tag }}, ${{ steps.stats.outputs.count }} structures)"
+            git push
+          fi
+
+      - name: Create release tag
+        if: env.SKIP_TAG != 'true'
+        working-directory: BAP-Mouse-Head
+        run: |
+          git tag -a "${{ steps.tag.outputs.tag }}" \
+            -m "Automated release: ${{ steps.stats.outputs.count }} structures"
+          git push origin "${{ steps.tag.outputs.tag }}"
