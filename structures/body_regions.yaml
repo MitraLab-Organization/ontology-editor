@@ -1092,6 +1092,14 @@ structures:
   name: Spinotrapezius (R)
   parent: BAP_0000050
   definition: Right spinal part of trapezius muscle
+- id: BAP_0099152
+  name: Clavotrapezius (L)
+  parent: BAP_0000050
+  definition: Left clavicular part of trapezius muscle
+- id: BAP_0099153
+  name: Clavotrapezius (R)
+  parent: BAP_0000050
+  definition: Right clavicular part of trapezius muscle
 - id: BAP_0021920
   name: Cleidooccipitalis (L)
   parent: BAP_0099114

@@ -12,8 +12,8 @@
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/bap.owl">
         <dcterms:title>BAP Mouse Head Atlas</dcterms:title>
         <dcterms:description>Brain Architecture Project Mouse Head Anatomical Atlas</dcterms:description>
-        <owl:versionInfo>1.0.0</owl:versionInfo>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
     </owl:Ontology>
 
     <!-- Annotation Properties -->
@@ -21223,6 +21223,20 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0012008"/>
         <obo:IAO_0000115 xml:lang="en">Right extraocular muscle; depresses and adducts the eye</obo:IAO_0000115>
         <rdfs:label xml:lang="en">Inferior rectus (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099152 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099152">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000050"/>
+        <obo:IAO_0000115 xml:lang="en">Left clavicular part of trapezius muscle</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Clavotrapezius (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099153 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099153">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000050"/>
+        <obo:IAO_0000115 xml:lang="en">Right clavicular part of trapezius muscle</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Clavotrapezius (R)</rdfs:label>
     </owl:Class>
 
 </rdf:RDF>

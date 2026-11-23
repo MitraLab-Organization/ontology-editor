@@ -76,8 +76,8 @@ EXPORT_PROFILES = {
     },
     "webprotege": {
         "name": "WebProtege-compatible",
-        "base_iri": "http://purl.obolibrary.org/obo/",
-        "xmlns": "http://purl.obolibrary.org/obo/#",
+        "base_iri": "http://purl.obolibrary.org/obo/BAP_",
+        "xmlns": "http://purl.obolibrary.org/obo/BAP_#",
         "title": "BAP Mouse Head Atlas Anatomical Atlas",
         "description": "Anatomical atlas ontology for Mouse (Mus musculus)",
         "license": "https://creativecommons.org/licenses/unspecified",
