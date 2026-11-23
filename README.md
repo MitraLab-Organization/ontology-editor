@@ -18,7 +18,7 @@ Changes are validated automatically via GitHub Actions and generate OWL files fo
 <!-- STATS_START -->
 📊 **Ontology Statistics**
 ```
-├── Structures: 2949
+├── Structures: 2951
 ├── Hierarchy depth: 15 levels
 └── Relationships: 89
     ├── Innervated By: 78
@@ -424,6 +424,8 @@ Body
 │   │   │   │   └── Trapezius
 │   │   │   │       ├── Acromiotrapezius (L)
 │   │   │   │       ├── Acromiotrapezius (R)
+│   │   │   │       ├── Clavotrapezius (L)
+│   │   │   │       ├── Clavotrapezius (R)
 │   │   │   │       ├── Spinotrapezius (L)
 │   │   │   │       └── Spinotrapezius (R)
 │   │   │   └── Neck muscles (spinal nerve innervated)
