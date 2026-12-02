@@ -2,7 +2,7 @@ metadata:
   category: regions
   description: Major body regions and organ system hierarchy
   version: 2.0.0
-  last_modified: '2026-07-13'
+  last_modified: '2026-12-02'
 structures:
 - id: BAP_0012000
   name: Body
@@ -472,6 +472,20 @@ structures:
   name: Lower eyelid (R)
   parent: BAP_0020007
   definition: Right lower eyelid
+- id: BAP_0099154
+  name: Nictitating membrane (L)
+  parent: BAP_0020007
+  definition: Left nictitating membrane; the third eyelid
+  synonyms:
+    - 3rd eyelid (L)
+    - Third eyelid (L)
+- id: BAP_0099155
+  name: Nictitating membrane (R)
+  parent: BAP_0020007
+  definition: Right nictitating membrane; the third eyelid
+  synonyms:
+    - 3rd eyelid (R)
+    - Third eyelid (R)
 - id: BAP_0099089
   name: Mystacial pad (L)
   parent: BAP_0020007

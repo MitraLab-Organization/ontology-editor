@@ -179,8 +179,12 @@ def get_existing_structures(conn) -> Dict[str, dict]:
     return structures
 
 
-def get_existing_hierarchies(conn) -> Dict[int, int]:
-    """Get existing hierarchies (child_id -> parent_id)."""
+def get_existing_hierarchies(conn) -> Dict[int, Optional[int]]:
+    """Get existing hierarchies (child_id -> parent_id).
+
+    A NULL parent is a real root row. Callers must test membership, not
+    truthiness, or the root is treated as missing and inserted again.
+    """
     cur = conn.cursor()
     cur.execute("""
         SELECT anatomical_entity_id, parent_entity_id
@@ -260,7 +264,7 @@ def sync_hierarchies(
     conn,
     yaml_structures: Dict[str, dict],
     id_map: Dict[str, int],
-    existing_hierarchies: Dict[int, int],
+    existing_hierarchies: Dict[int, Optional[int]],
     stats: SyncStats,
     dry_run: bool = False
 ):
@@ -290,9 +294,7 @@ def sync_hierarchies(
             stats.errors.append(f"Parent not found for {bap_id}: {parent_bap_id}")
             continue
         
-        existing_parent = existing_hierarchies.get(child_db_id)
-        
-        if existing_parent is None:
+        if child_db_id not in existing_hierarchies:
             # Insert new hierarchy
             print(f"    + ADD hierarchy: {struct_name} (ID:{child_db_id}) -> parent: {parent_name} (ID:{parent_db_id})")
             if not dry_run:
@@ -303,8 +305,9 @@ def sync_hierarchies(
                 """, (next_id, child_db_id, parent_db_id))
             next_id += 1
             stats.hierarchies_added += 1
-        elif existing_parent != parent_db_id:
+        elif existing_hierarchies[child_db_id] != parent_db_id:
             # Update hierarchy
+            existing_parent = existing_hierarchies[child_db_id]
             print(f"    ~ UPDATE hierarchy: {struct_name} (ID:{child_db_id}) -> parent: {parent_name} (ID:{parent_db_id}) [was: {existing_parent}]")
             if not dry_run:
                 cur.execute("""
