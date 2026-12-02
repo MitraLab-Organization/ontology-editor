@@ -18,7 +18,7 @@ Changes are validated automatically via GitHub Actions and generate OWL files fo
 <!-- STATS_START -->
 📊 **Ontology Statistics**
 ```
-├── Structures: 2951
+├── Structures: 2953
 ├── Hierarchy depth: 15 levels
 └── Relationships: 89
     ├── Innervated By: 78
@@ -98,6 +98,8 @@ Body
 │   │   │   └── Whiskers (L)
 │   │   ├── Mystacial pad (R)
 │   │   │   └── Whiskers (R)
+│   │   ├── Nictitating membrane (L)
+│   │   ├── Nictitating membrane (R)
 │   │   ├── Philtrum
 │   │   ├── Upper eyelid (L)
 │   │   ├── Upper eyelid (R)
