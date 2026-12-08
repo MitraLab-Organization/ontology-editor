@@ -18,7 +18,7 @@ Changes are validated automatically via GitHub Actions and generate OWL files fo
 <!-- STATS_START -->
 📊 **Ontology Statistics**
 ```
-├── Structures: 2953
+├── Structures: 2978
 ├── Hierarchy depth: 15 levels
 └── Relationships: 89
     ├── Innervated By: 78
@@ -43,6 +43,12 @@ Body
 │   ├── Hindlimb (R)
 │   └── Tail
 ├── Head
+│   ├── Connective tissue
+│   │   ├── Brown adipose tissue
+│   │   ├── Dense irregular connective tissue
+│   │   ├── Dense regular connective tissue
+│   │   ├── Loose connective tissue (areolar)
+│   │   └── White adipose tissue
 │   ├── Head cavities and passages
 │   │   ├── Ear Cavities
 │   │   │   ├── Eustachian tube (L)
@@ -272,8 +278,12 @@ Body
 │   │       │   ├── Occipital
 │   │       │   ├── Parietal (L)
 │   │       │   ├── Parietal (R)
+│   │       │   ├── Petrosal (L)
+│   │       │   ├── Petrosal (R)
 │   │       │   ├── Presphenoid (L)
 │   │       │   ├── Presphenoid (R)
+│   │       │   ├── Tympanic bulla (L)
+│   │       │   ├── Tympanic bulla (R)
 │   │       │   ├── Tympanic membrane (L)
 │   │       │   └── Tympanic membrane (R)
 │   │       └── Viscerocranium
@@ -375,6 +385,12 @@ Body
 │       ├── Upper molar 3 (L)
 │       └── Upper molar 3 (R)
 ├── Neck
+│   ├── Connective tissue
+│   │   ├── Brown adipose tissue
+│   │   ├── Dense irregular connective tissue
+│   │   ├── Dense regular connective tissue
+│   │   ├── Loose connective tissue (areolar)
+│   │   └── White adipose tissue
 │   ├── Neck cavities and passages
 │   │   ├── Larynx
 │   │   └── Pharynx
@@ -430,40 +446,49 @@ Body
 │   │   │   │       ├── Clavotrapezius (R)
 │   │   │   │       ├── Spinotrapezius (L)
 │   │   │   │       └── Spinotrapezius (R)
-│   │   │   └── Neck muscles (spinal nerve innervated)
-│   │   │       ├── Cricothyroideus (L)
-│   │   │       ├── Cricothyroideus (R)
-│   │   │       ├── Epaxial Neck muscles (dorsal ramus innervated)
-│   │   │       │   ├── Semispinalis (L)
-│   │   │       │   ├── Semispinalis (R)
-│   │   │       │   ├── Splenius (L)
-│   │   │       │   │   ├── Splenius capitis (L)
-│   │   │       │   │   └── Splenius cervicis (L)
-│   │   │       │   ├── Splenius (R)
-│   │   │       │   │   ├── Splenius capitis (R)
-│   │   │       │   │   └── Splenius cervicis (R)
-│   │   │       │   ├── Transversospinalis muscles (L)
-│   │   │       │   └── Transversospinalis muscles (R)
-│   │   │       ├── Hypaxial Neck muscles (ventral ramus innervated)
-│   │   │       │   ├── Esophagus muscles
-│   │   │       │   ├── Longus capitis (L)
-│   │   │       │   ├── Longus capitis (R)
-│   │   │       │   ├── Longus colli (L)
-│   │   │       │   ├── Longus colli (R)
-│   │   │       │   ├── Scalenus dorsalis (L)
-│   │   │       │   ├── Scalenus dorsalis (R)
-│   │   │       │   ├── Scalenus medius (L)
-│   │   │       │   ├── Scalenus medius (R)
-│   │   │       │   ├── Scalenus ventralis (L)
-│   │   │       │   └── Scalenus ventralis (R)
-│   │   │       ├── Omohyoideus (L)
-│   │   │       ├── Omohyoideus (R)
-│   │   │       ├── Sternohyoideus (L)
-│   │   │       ├── Sternohyoideus (R)
-│   │   │       ├── Sternothyroideus (L)
-│   │   │       ├── Sternothyroideus (R)
-│   │   │       ├── Thyrohyoideus (L)
-│   │   │       └── Thyrohyoideus (R)
+│   │   │   ├── Neck muscles (spinal nerve innervated)
+│   │   │   │   ├── Cricothyroideus (L)
+│   │   │   │   ├── Cricothyroideus (R)
+│   │   │   │   ├── Epaxial Neck muscles (dorsal ramus innervated)
+│   │   │   │   │   ├── Semispinalis (L)
+│   │   │   │   │   ├── Semispinalis (R)
+│   │   │   │   │   ├── Splenius (L)
+│   │   │   │   │   │   ├── Splenius capitis (L)
+│   │   │   │   │   │   └── Splenius cervicis (L)
+│   │   │   │   │   ├── Splenius (R)
+│   │   │   │   │   │   ├── Splenius capitis (R)
+│   │   │   │   │   │   └── Splenius cervicis (R)
+│   │   │   │   │   ├── Transversospinalis muscles (L)
+│   │   │   │   │   └── Transversospinalis muscles (R)
+│   │   │   │   ├── Hypaxial Neck muscles (ventral ramus innervated)
+│   │   │   │   │   ├── Esophagus muscles
+│   │   │   │   │   ├── Longus capitis (L)
+│   │   │   │   │   ├── Longus capitis (R)
+│   │   │   │   │   ├── Longus colli (L)
+│   │   │   │   │   ├── Longus colli (R)
+│   │   │   │   │   ├── Scalenus dorsalis (L)
+│   │   │   │   │   ├── Scalenus dorsalis (R)
+│   │   │   │   │   ├── Scalenus medius (L)
+│   │   │   │   │   ├── Scalenus medius (R)
+│   │   │   │   │   ├── Scalenus ventralis (L)
+│   │   │   │   │   └── Scalenus ventralis (R)
+│   │   │   │   ├── Omohyoideus (L)
+│   │   │   │   ├── Omohyoideus (R)
+│   │   │   │   ├── Sternohyoideus (L)
+│   │   │   │   ├── Sternohyoideus (R)
+│   │   │   │   ├── Sternothyroideus (L)
+│   │   │   │   ├── Sternothyroideus (R)
+│   │   │   │   ├── Thyrohyoideus (L)
+│   │   │   │   └── Thyrohyoideus (R)
+│   │   │   └── Suboccipital muscles
+│   │   │       ├── Obliquus capitis caudalis (L)
+│   │   │       ├── Obliquus capitis caudalis (R)
+│   │   │       ├── Obliquus capitis cranialis (L)
+│   │   │       ├── Obliquus capitis cranialis (R)
+│   │   │       ├── Rectus capitis dorsalis major (L)
+│   │   │       ├── Rectus capitis dorsalis major (R)
+│   │   │       ├── Rectus capitis dorsalis minor (L)
+│   │   │       └── Rectus capitis dorsalis minor (R)
 │   │   └── Neck skeletal system
 │   │       ├── Cervical vertebra
 │   │       │   ├── C1
