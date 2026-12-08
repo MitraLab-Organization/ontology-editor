@@ -1287,64 +1287,82 @@ structures:
 
 # Head connective tissue
 - id: BAP_0099169
-  name: Connective tissue
+  name: Head connective tissue
   parent: BAP_0000001
   definition: Connective tissues of the head
+  synonyms:
+    - Connective tissue
 - id: BAP_0099170
-  name: Brown adipose tissue
+  name: Head brown adipose tissue
   parent: BAP_0099169
   definition: Brown adipose tissue of the head
   synonyms:
+    - Brown adipose tissue
     - Brown fat
 - id: BAP_0099171
-  name: White adipose tissue
+  name: Head white adipose tissue
   parent: BAP_0099169
   definition: White adipose tissue of the head
   synonyms:
+    - White adipose tissue
     - White fat
 - id: BAP_0099172
-  name: Loose connective tissue (areolar)
+  name: Head loose connective tissue (areolar)
   parent: BAP_0099169
   definition: Areolar connective tissue of the head
   synonyms:
+    - Loose connective tissue (areolar)
     - Areolar connective tissue
 - id: BAP_0099173
-  name: Dense regular connective tissue
+  name: Head dense regular connective tissue
   parent: BAP_0099169
   definition: Dense regular connective tissue of the head
+  synonyms:
+    - Dense regular connective tissue
 - id: BAP_0099174
-  name: Dense irregular connective tissue
+  name: Head dense irregular connective tissue
   parent: BAP_0099169
   definition: Dense irregular connective tissue of the head
+  synonyms:
+    - Dense irregular connective tissue
 
 # Neck connective tissue
 - id: BAP_0099175
-  name: Connective tissue
+  name: Neck connective tissue
   parent: BAP_0000002
   definition: Connective tissues of the neck
+  synonyms:
+    - Connective tissue
 - id: BAP_0099176
-  name: Brown adipose tissue
+  name: Neck brown adipose tissue
   parent: BAP_0099175
   definition: Brown adipose tissue of the neck
   synonyms:
+    - Brown adipose tissue
     - Brown fat
 - id: BAP_0099177
-  name: White adipose tissue
+  name: Neck white adipose tissue
   parent: BAP_0099175
   definition: White adipose tissue of the neck
   synonyms:
+    - White adipose tissue
     - White fat
 - id: BAP_0099178
-  name: Loose connective tissue (areolar)
+  name: Neck loose connective tissue (areolar)
   parent: BAP_0099175
   definition: Areolar connective tissue of the neck
   synonyms:
+    - Loose connective tissue (areolar)
     - Areolar connective tissue
 - id: BAP_0099179
-  name: Dense regular connective tissue
+  name: Neck dense regular connective tissue
   parent: BAP_0099175
   definition: Dense regular connective tissue of the neck
+  synonyms:
+    - Dense regular connective tissue
 - id: BAP_0099180
-  name: Dense irregular connective tissue
+  name: Neck dense irregular connective tissue
   parent: BAP_0099175
   definition: Dense irregular connective tissue of the neck
+  synonyms:
+    - Dense irregular connective tissue

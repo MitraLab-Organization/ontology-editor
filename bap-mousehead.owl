@@ -21348,84 +21348,84 @@
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099169">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000001"/>
         <obo:IAO_0000115 xml:lang="en">Connective tissues of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Head connective tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099170 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099170">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
         <obo:IAO_0000115 xml:lang="en">Brown adipose tissue of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Brown adipose tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Head brown adipose tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099171 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099171">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
         <obo:IAO_0000115 xml:lang="en">White adipose tissue of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">White adipose tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Head white adipose tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099172 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099172">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
         <obo:IAO_0000115 xml:lang="en">Areolar connective tissue of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Loose connective tissue (areolar)</rdfs:label>
+        <rdfs:label xml:lang="en">Head loose connective tissue (areolar)</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099173 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099173">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
         <obo:IAO_0000115 xml:lang="en">Dense regular connective tissue of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Dense regular connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Head dense regular connective tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099174 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099174">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
         <obo:IAO_0000115 xml:lang="en">Dense irregular connective tissue of the head</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Dense irregular connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Head dense irregular connective tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099175 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099175">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000002"/>
         <obo:IAO_0000115 xml:lang="en">Connective tissues of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Neck connective tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099176 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099176">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
         <obo:IAO_0000115 xml:lang="en">Brown adipose tissue of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Brown adipose tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Neck brown adipose tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099177 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099177">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
         <obo:IAO_0000115 xml:lang="en">White adipose tissue of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">White adipose tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Neck white adipose tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099178 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099178">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
         <obo:IAO_0000115 xml:lang="en">Areolar connective tissue of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Loose connective tissue (areolar)</rdfs:label>
+        <rdfs:label xml:lang="en">Neck loose connective tissue (areolar)</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099179 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099179">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
         <obo:IAO_0000115 xml:lang="en">Dense regular connective tissue of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Dense regular connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Neck dense regular connective tissue</rdfs:label>
     </owl:Class>
 
     <!-- http://purl.obolibrary.org/obo/BAP_0099180 -->
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099180">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
         <obo:IAO_0000115 xml:lang="en">Dense irregular connective tissue of the neck</obo:IAO_0000115>
-        <rdfs:label xml:lang="en">Dense irregular connective tissue</rdfs:label>
+        <rdfs:label xml:lang="en">Neck dense irregular connective tissue</rdfs:label>
     </owl:Class>
 
 </rdf:RDF>
