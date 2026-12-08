@@ -43,12 +43,6 @@ Body
 │   ├── Hindlimb (R)
 │   └── Tail
 ├── Head
-│   ├── Connective tissue
-│   │   ├── Brown adipose tissue
-│   │   ├── Dense irregular connective tissue
-│   │   ├── Dense regular connective tissue
-│   │   ├── Loose connective tissue (areolar)
-│   │   └── White adipose tissue
 │   ├── Head cavities and passages
 │   │   ├── Ear Cavities
 │   │   │   ├── Eustachian tube (L)
@@ -69,6 +63,12 @@ Body
 │   │   ├── Oral cavity
 │   │   ├── Paranasal sinuses (L)
 │   │   └── Paranasal sinuses (R)
+│   ├── Head connective tissue
+│   │   ├── Head brown adipose tissue
+│   │   ├── Head dense irregular connective tissue
+│   │   ├── Head dense regular connective tissue
+│   │   ├── Head loose connective tissue (areolar)
+│   │   └── Head white adipose tissue
 │   ├── Head endocrine and exocrine system
 │   │   ├── Lacrimal gland
 │   │   │   ├── Extraorbital lacrimal gland (L)
@@ -385,16 +385,16 @@ Body
 │       ├── Upper molar 3 (L)
 │       └── Upper molar 3 (R)
 ├── Neck
-│   ├── Connective tissue
-│   │   ├── Brown adipose tissue
-│   │   ├── Dense irregular connective tissue
-│   │   ├── Dense regular connective tissue
-│   │   ├── Loose connective tissue (areolar)
-│   │   └── White adipose tissue
 │   ├── Neck cavities and passages
 │   │   ├── Larynx
 │   │   └── Pharynx
 │   │       └── Esophagus
+│   ├── Neck connective tissue
+│   │   ├── Neck brown adipose tissue
+│   │   ├── Neck dense irregular connective tissue
+│   │   ├── Neck dense regular connective tissue
+│   │   ├── Neck loose connective tissue (areolar)
+│   │   └── Neck white adipose tissue
 │   ├── Neck endocrine and exocrine system
 │   │   └── Thyroid gland
 │   ├── Neck integumentary system
