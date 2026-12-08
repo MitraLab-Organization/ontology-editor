@@ -2,7 +2,7 @@ metadata:
   category: regions
   description: Major body regions and organ system hierarchy
   version: 2.0.0
-  last_modified: '2026-12-02'
+  last_modified: '2026-12-08'
 structures:
 - id: BAP_0012000
   name: Body
@@ -1218,3 +1218,133 @@ structures:
   name: Auricularis superior (R)
   parent: BAP_0012010
   definition: Right superior auricular muscle; elevates ear
+
+# Neurocranium bones
+- id: BAP_0099156
+  name: Tympanic bulla (L)
+  parent: BAP_0000138
+  definition: Left tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium
+  synonyms:
+    - Auditory bulla (L)
+- id: BAP_0099157
+  name: Tympanic bulla (R)
+  parent: BAP_0000138
+  definition: Right tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium
+  synonyms:
+    - Auditory bulla (R)
+- id: BAP_0099158
+  name: Petrosal (L)
+  parent: BAP_0000138
+  definition: Left petrosal; the petrous part of the temporal bone, housing the inner ear
+  synonyms:
+    - Petrous temporal (L)
+    - Petrous part of temporal bone (L)
+- id: BAP_0099159
+  name: Petrosal (R)
+  parent: BAP_0000138
+  definition: Right petrosal; the petrous part of the temporal bone, housing the inner ear
+  synonyms:
+    - Petrous temporal (R)
+    - Petrous part of temporal bone (R)
+
+# Suboccipital muscles (under Neck muscles)
+- id: BAP_0099160
+  name: Suboccipital muscles
+  parent: BAP_0021101
+  definition: Muscles of the craniocervical junction that extend and rotate the head
+- id: BAP_0099161
+  name: Rectus capitis dorsalis major (L)
+  parent: BAP_0099160
+  definition: Left rectus capitis dorsalis major; extends the head and rotates it to the same side
+- id: BAP_0099162
+  name: Rectus capitis dorsalis major (R)
+  parent: BAP_0099160
+  definition: Right rectus capitis dorsalis major; extends the head and rotates it to the same side
+- id: BAP_0099163
+  name: Rectus capitis dorsalis minor (L)
+  parent: BAP_0099160
+  definition: Left rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint
+- id: BAP_0099164
+  name: Rectus capitis dorsalis minor (R)
+  parent: BAP_0099160
+  definition: Right rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint
+- id: BAP_0099165
+  name: Obliquus capitis cranialis (L)
+  parent: BAP_0099160
+  definition: Left obliquus capitis cranialis; extends and laterally flexes the head
+- id: BAP_0099166
+  name: Obliquus capitis cranialis (R)
+  parent: BAP_0099160
+  definition: Right obliquus capitis cranialis; extends and laterally flexes the head
+- id: BAP_0099167
+  name: Obliquus capitis caudalis (L)
+  parent: BAP_0099160
+  definition: Left obliquus capitis caudalis; rotates the atlas on the axis
+- id: BAP_0099168
+  name: Obliquus capitis caudalis (R)
+  parent: BAP_0099160
+  definition: Right obliquus capitis caudalis; rotates the atlas on the axis
+
+# Head connective tissue
+- id: BAP_0099169
+  name: Connective tissue
+  parent: BAP_0000001
+  definition: Connective tissues of the head
+- id: BAP_0099170
+  name: Brown adipose tissue
+  parent: BAP_0099169
+  definition: Brown adipose tissue of the head
+  synonyms:
+    - Brown fat
+- id: BAP_0099171
+  name: White adipose tissue
+  parent: BAP_0099169
+  definition: White adipose tissue of the head
+  synonyms:
+    - White fat
+- id: BAP_0099172
+  name: Loose connective tissue (areolar)
+  parent: BAP_0099169
+  definition: Areolar connective tissue of the head
+  synonyms:
+    - Areolar connective tissue
+- id: BAP_0099173
+  name: Dense regular connective tissue
+  parent: BAP_0099169
+  definition: Dense regular connective tissue of the head
+- id: BAP_0099174
+  name: Dense irregular connective tissue
+  parent: BAP_0099169
+  definition: Dense irregular connective tissue of the head
+
+# Neck connective tissue
+- id: BAP_0099175
+  name: Connective tissue
+  parent: BAP_0000002
+  definition: Connective tissues of the neck
+- id: BAP_0099176
+  name: Brown adipose tissue
+  parent: BAP_0099175
+  definition: Brown adipose tissue of the neck
+  synonyms:
+    - Brown fat
+- id: BAP_0099177
+  name: White adipose tissue
+  parent: BAP_0099175
+  definition: White adipose tissue of the neck
+  synonyms:
+    - White fat
+- id: BAP_0099178
+  name: Loose connective tissue (areolar)
+  parent: BAP_0099175
+  definition: Areolar connective tissue of the neck
+  synonyms:
+    - Areolar connective tissue
+- id: BAP_0099179
+  name: Dense regular connective tissue
+  parent: BAP_0099175
+  definition: Dense regular connective tissue of the neck
+- id: BAP_0099180
+  name: Dense irregular connective tissue
+  parent: BAP_0099175
+  definition: Dense irregular connective tissue of the neck

@@ -21253,6 +21253,181 @@
         <rdfs:label xml:lang="en">Nictitating membrane (R)</rdfs:label>
     </owl:Class>
 
+    <!-- http://purl.obolibrary.org/obo/BAP_0099156 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099156">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000138"/>
+        <obo:IAO_0000115 xml:lang="en">Left tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Tympanic bulla (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099157 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099157">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000138"/>
+        <obo:IAO_0000115 xml:lang="en">Right tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Tympanic bulla (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099158 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099158">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000138"/>
+        <obo:IAO_0000115 xml:lang="en">Left petrosal; the petrous part of the temporal bone, housing the inner ear</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Petrosal (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099159 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099159">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000138"/>
+        <obo:IAO_0000115 xml:lang="en">Right petrosal; the petrous part of the temporal bone, housing the inner ear</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Petrosal (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099160 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099160">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0021101"/>
+        <obo:IAO_0000115 xml:lang="en">Muscles of the craniocervical junction that extend and rotate the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Suboccipital muscles</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099161 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099161">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Left rectus capitis dorsalis major; extends the head and rotates it to the same side</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Rectus capitis dorsalis major (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099162 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099162">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Right rectus capitis dorsalis major; extends the head and rotates it to the same side</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Rectus capitis dorsalis major (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099163 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099163">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Left rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Rectus capitis dorsalis minor (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099164 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099164">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Right rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Rectus capitis dorsalis minor (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099165 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099165">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Left obliquus capitis cranialis; extends and laterally flexes the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Obliquus capitis cranialis (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099166 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099166">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Right obliquus capitis cranialis; extends and laterally flexes the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Obliquus capitis cranialis (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099167 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099167">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Left obliquus capitis caudalis; rotates the atlas on the axis</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Obliquus capitis caudalis (L)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099168 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099168">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099160"/>
+        <obo:IAO_0000115 xml:lang="en">Right obliquus capitis caudalis; rotates the atlas on the axis</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Obliquus capitis caudalis (R)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099169 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099169">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000001"/>
+        <obo:IAO_0000115 xml:lang="en">Connective tissues of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Connective tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099170 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099170">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
+        <obo:IAO_0000115 xml:lang="en">Brown adipose tissue of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Brown adipose tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099171 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099171">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
+        <obo:IAO_0000115 xml:lang="en">White adipose tissue of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">White adipose tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099172 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099172">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
+        <obo:IAO_0000115 xml:lang="en">Areolar connective tissue of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Loose connective tissue (areolar)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099173 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099173">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
+        <obo:IAO_0000115 xml:lang="en">Dense regular connective tissue of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Dense regular connective tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099174 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099174">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099169"/>
+        <obo:IAO_0000115 xml:lang="en">Dense irregular connective tissue of the head</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Dense irregular connective tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099175 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099175">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0000002"/>
+        <obo:IAO_0000115 xml:lang="en">Connective tissues of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Connective tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099176 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099176">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
+        <obo:IAO_0000115 xml:lang="en">Brown adipose tissue of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Brown adipose tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099177 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099177">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
+        <obo:IAO_0000115 xml:lang="en">White adipose tissue of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">White adipose tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099178 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099178">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
+        <obo:IAO_0000115 xml:lang="en">Areolar connective tissue of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Loose connective tissue (areolar)</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099179 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099179">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
+        <obo:IAO_0000115 xml:lang="en">Dense regular connective tissue of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Dense regular connective tissue</rdfs:label>
+    </owl:Class>
+
+    <!-- http://purl.obolibrary.org/obo/BAP_0099180 -->
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BAP_0099180">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BAP_0099175"/>
+        <obo:IAO_0000115 xml:lang="en">Dense irregular connective tissue of the neck</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">Dense irregular connective tissue</rdfs:label>
+    </owl:Class>
+
 </rdf:RDF>
 
 <!-- Generated by BAP Ontology Generator -->
