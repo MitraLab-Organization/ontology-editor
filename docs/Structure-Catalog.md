@@ -1,13 +1,13 @@
 # Complete Structure Catalog
 
-**Total Structures:** 2,941
+**Total Structures:** 2,982
 
 This page lists all anatomical structures in the BAP ontology with complete details.
 
 ## Structures by System
 
 
-### Body Regions (290 structures)
+### Body Regions (325 structures)
 
 | ID | Name | Parent | Definition |
 |----|------|--------|------------|
@@ -41,6 +41,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021889` | **Ceratohyoideus (R)** | Muscles of facial expression | Right muscle of hyoid apparatus |
 | `BAP_0021796` | **Clavicle (L)** | Forelimb (L) | Left collarbone |
 | `BAP_0021797` | **Clavicle (R)** | Forelimb (R) | Right collarbone |
+| `BAP_0099152` | **Clavotrapezius (L)** | Trapezius | Left clavicular part of trapezius muscle |
+| `BAP_0099153` | **Clavotrapezius (R)** | Trapezius | Right clavicular part of trapezius muscle |
 | `BAP_0021922` | **Cleidomastoideus (L)** | Neck muscles (cranial nerve innervated) | Left muscle connecting clavicle to mastoid process |
 | `BAP_0021923` | **Cleidomastoideus (R)** | Neck muscles (cranial nerve innervated) | Right muscle connecting clavicle to mastoid process |
 | `BAP_0021920` | **Cleidooccipitalis (L)** | Neck muscles (cranial nerve innervated) | Left muscle connecting clavicle to occiput |
@@ -80,6 +82,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0099112` | **Epaxial Neck muscles (dorsal ramus innervated)** | Neck muscles (spinal nerve innervated) | Deep back muscles of the neck innervated by dorsal rami of spinal nerves |
 | `BAP_0021754` | **Ethmoid (L)** | Neurocranium | Left ethmoid bone; forms part of nasal cavity and orbit |
 | `BAP_0021755` | **Ethmoid (R)** | Neurocranium | Right ethmoid bone; forms part of nasal cavity and orbit |
+| `BAP_0099144` | **Ethmoturbinate (L)** | Nasal cavity | Left ethmoid turbinate of the nasal cavity |
+| `BAP_0099145` | **Ethmoturbinate (R)** | Nasal cavity | Right ethmoid turbinate of the nasal cavity |
 | `BAP_0022011` | **Eustachian tube (L)** | Ear Cavities | Left auditory tube connecting middle ear to nasopharynx |
 | `BAP_0022012` | **Eustachian tube (R)** | Ear Cavities | Right auditory tube connecting middle ear to nasopharynx |
 | `BAP_0012010` | **External Ear Muscles** | Muscles of facial expression | Muscles controlling pinna movement and positioning |
@@ -102,17 +106,13 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0022027` | **Harderian gland (L)** | Lacrimal gland | Left gland located behind the eye; secretes lipids |
 | `BAP_0022028` | **Harderian gland (R)** | Lacrimal gland | Right gland located behind the eye; secretes lipids |
 | `BAP_0000001` | **Head** | Body | Head region of the mouse |
+| `BAP_0099170` | **Head brown adipose tissue** | Head connective tissue | Brown adipose tissue of the head |
 | `BAP_0020006` | **Head cavities and passages** | Head | Anatomical spaces and passages of the head |
 | `BAP_0020202` | **Head central nervous system** | Head nervous system | Central nervous system structures in the head |
-| `BAP_0020005` | **Head endocrine and exocrine system** | Head | Glandular structures of the head |
-| `BAP_0020007` | **Head integumentary system** | Head | Skin and external structures of the head |
-| `BAP_0021720` | **Head lymphatics (L)** | Head vascular system | Left lymphatic structures of the head |
-| `BAP_0021721` | **Head lymphatics (R)** | Head vascular system | Right lymphatic structures of the head |
-| `BAP_0020001` | **Head musculoskeletal system** | Head | Musculoskeletal structures of the head including muscles and cranium |
-| `BAP_0020002` | **Head nervous system** | Head | Neural structures of the head |
-| `BAP_0020201` | **Head peripheral nervous system** | Head nervous system | Peripheral nerves of the head |
+| `BAP_0099169` | **Head connective tissue** | Head | Connective tissues of the head |
+| `BAP_0099174` | **Head dense irregular connective tissue** | Head connective tissue | Dense irregular connective tissue of the head |
 
-*...and 190 more*
+*...and 225 more*
 
 ### Brain (2479 structures)
 
@@ -221,7 +221,7 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 
 *...and 2379 more*
 
-### Muscles (94 structures)
+### Muscles (96 structures)
 
 | ID | Name | Parent | Definition |
 |----|------|--------|------------|
@@ -238,6 +238,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021873` | **Hyoglossus (R)** | Extrinsic tongue muscles | Right extrinsic tongue muscle; depresses and retracts the tongue |
 | `BAP_0021944` | **Inferior oblique (L)** | Eye Muscles | Left extraocular muscle; rotates eye upward and laterally |
 | `BAP_0021945` | **Inferior oblique (R)** | Eye Muscles | Right extraocular muscle; rotates eye upward and laterally |
+| `BAP_0099150` | **Inferior rectus (L)** | Eye Muscles | Left extraocular muscle; depresses and adducts the eye |
+| `BAP_0099151` | **Inferior rectus (R)** | Eye Muscles | Right extraocular muscle; depresses and adducts the eye |
 | `BAP_0021702` | **Intrinsic tongue muscles** | Tongue muscles | Tongue muscles that originate within the tongue |
 | `BAP_0021703` | **Laryngeal muscles** | Neck muscles (cranial nerve innervated) | Laryngeal muscles |
 | `BAP_0021946` | **Lateral rectus (L)** | Eye Muscles | Left extraocular muscle; abducts the eye (moves laterally) |
@@ -320,7 +322,7 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021804` | **Zygomaticomandibularis (L)** | Masseter | Left accessory masticatory muscle; assists in jaw elevation |
 | `BAP_0021805` | **Zygomaticomandibularis (R)** | Masseter | Right accessory masticatory muscle; assists in jaw elevation |
 
-### Nerves (24 structures)
+### Nerves (28 structures)
 
 | ID | Name | Parent | Definition |
 |----|------|--------|------------|
@@ -330,8 +332,12 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021733` | **Cervical nerves (R)** | Neck peripheral nervous system | Right spinal nerves of the cervical region |
 | `BAP_0021974` | **Facial nerve (L)** | Cranial Nerves | Left seventh cranial nerve, motor for facial expression |
 | `BAP_0021975` | **Facial nerve (R)** | Cranial Nerves | Right seventh cranial nerve, motor for facial expression |
+| `BAP_0099183` | **Geniculate ganglion (L)** | Facial nerve (L) | Left geniculate ganglion; the sensory ganglion of the facial nerve |
+| `BAP_0099184` | **Geniculate ganglion (R)** | Facial nerve (R) | Right geniculate ganglion; the sensory ganglion of the facial nerve |
 | `BAP_0021978` | **Glossopharyngeal nerve (L)** | Cranial Nerves | Left ninth cranial nerve, sensory and motor for pharynx and tongue |
 | `BAP_0021979` | **Glossopharyngeal nerve (R)** | Cranial Nerves | Right ninth cranial nerve, sensory and motor for pharynx and tongue |
+| `BAP_0099181` | **Greater petrosal nerve (L)** | Facial nerve (L) | Left greater petrosal nerve; a parasympathetic branch of the facial nerve |
+| `BAP_0099182` | **Greater petrosal nerve (R)** | Facial nerve (R) | Right greater petrosal nerve; a parasympathetic branch of the facial nerve |
 | `BAP_0021984` | **Hypoglossal nerve (L)** | Cranial Nerves | Left twelfth cranial nerve, motor for tongue muscles |
 | `BAP_0021985` | **Hypoglossal nerve (R)** | Cranial Nerves | Right twelfth cranial nerve, motor for tongue muscles |
 | `BAP_0021966` | **Oculomotor nerve (L)** | Cranial Nerves | Left third cranial nerve, motor for eye movement |

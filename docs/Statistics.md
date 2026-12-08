@@ -6,9 +6,9 @@ Comprehensive analytics and metrics for the BAP ontology.
 
 | Metric | Value |
 |--------|-------|
-| Total Structures | 2,941 |
+| Total Structures | 2,982 |
 | Total Relationships | 89 |
-| Average Children per Parent | 4.84 |
+| Average Children per Parent | 4.86 |
 
 ## Most Connected Structures
 
@@ -37,11 +37,11 @@ Comprehensive analytics and metrics for the BAP ontology.
 
 | File | Count | Percentage |
 |------|-------|------------|
-| `brain.yaml` | 2479 | 84.3% |
-| `body_regions.yaml` | 290 | 9.9% |
-| `muscles.yaml` | 94 | 3.2% |
-| `skeletal.yaml` | 46 | 1.6% |
-| `nerves.yaml` | 24 | 0.8% |
+| `brain.yaml` | 2479 | 83.1% |
+| `body_regions.yaml` | 325 | 10.9% |
+| `muscles.yaml` | 96 | 3.2% |
+| `skeletal.yaml` | 46 | 1.5% |
+| `nerves.yaml` | 28 | 0.9% |
 | `vessels.yaml` | 8 | 0.3% |
 
 

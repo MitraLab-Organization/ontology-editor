@@ -1,26 +1,93 @@
 # Change History
 
-**Last Updated:** 2026-08-10 19:45:12 UTC
+**Last Updated:** 2026-12-08 20:55:24 UTC
 
-**Period:** Last 32 commits
+**Period:** Last 38 commits
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| **Total Commits** | 32 |
+| **Total Commits** | 38 |
 | **Active Contributors** | 2 |
-| Structure Changes | 23 |
-| Other Changes | 6 |
+| Structure Changes | 28 |
+| Other Changes | 7 |
 | Update Changes | 2 |
 | Relationship Changes | 1 |
 
 ## Contributors
 
-- **Ken**: 29 commit(s)
+- **Ken**: 35 commit(s)
 - **Mivangod**: 3 commit(s)
 
 ## Recent Changes
+
+
+### 2026-12-08 (3 commits)
+
+#### 📦 Add greater petrosal nerve and geniculate ganglion under each facial nerve.
+
+*By Ken at 20:55 · [`aa13bea`](../../commit/aa13bead5cee7cf834b813df7f19e6bbfec83825)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/nerves.yaml`
+
+#### 📝 Give head and neck connective tissues distinct labels.
+
+*By Ken at 17:22 · [`8216521`](../../commit/82165216dae51642d482cc8cc3516d495b18c16e)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
+
+#### 📦 Add tympanic bulla, petrosal, suboccipital muscles, and head and neck connective tissue.
+
+*By Ken at 17:19 · [`9cdcfe9`](../../commit/9cdcfe9becb30b0828f5f0bab03e9f08d4369426)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
+
+
+### 2026-12-02 (1 commits)
+
+#### 📦 Add nictitating membrane L/R under the head integumentary system.
+
+*By Ken at 16:13 · [`67ca00e`](../../commit/67ca00e7beaed9de3a1cea7741c40c197975941b)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
+
+
+### 2026-11-23 (1 commits)
+
+#### 📦 Add Clavotrapezius L/R; fix WebProtege export IRI (Nov 22 2026)
+
+*By Ken at 01:39 · [`5d592d5`](../../commit/5d592d5564e2442c3ec28714b958557e2047e086)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
+
+
+### 2026-10-18 (1 commits)
+
+#### 📦 Add Oct 12 2026 structures: turbinates and inferior rectus
+
+*By Ken at 00:20 · [`8c28e8b`](../../commit/8c28e8b27d5591d0f7a0c8c765fc16f4c0162bae)*
+
+- ✏️ Modified 2 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
+- `structures/muscles.yaml`
 
 
 ### 2026-08-10 (1 commits)

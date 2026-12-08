@@ -1,12 +1,12 @@
 # BAP Ontology Wiki
 
-**Last Updated:** 2026-08-10 19:45:12 UTC
+**Last Updated:** 2026-12-08 20:55:24 UTC
 
 ## 📊 Overview Statistics
 
 | Metric | Count |
 |--------|-------|
-| **Total Structures** | 2,941 |
+| **Total Structures** | 2,982 |
 | **Total Relationships** | 89 |
 | **Root Structures** | 1 |
 | **Maximum Hierarchy Depth** | 15 levels |
@@ -16,10 +16,10 @@
 
 | File | Structures |
 |------|------------|
-| `body_regions.yaml` | 290 |
+| `body_regions.yaml` | 325 |
 | `brain.yaml` | 2479 |
-| `muscles.yaml` | 94 |
-| `nerves.yaml` | 24 |
+| `muscles.yaml` | 96 |
+| `nerves.yaml` | 28 |
 | `skeletal.yaml` | 46 |
 | `vessels.yaml` | 8 |
 
