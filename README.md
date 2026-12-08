@@ -18,7 +18,7 @@ Changes are validated automatically via GitHub Actions and generate OWL files fo
 <!-- STATS_START -->
 📊 **Ontology Statistics**
 ```
-├── Structures: 2978
+├── Structures: 2982
 ├── Hierarchy depth: 15 levels
 └── Relationships: 89
     ├── Innervated By: 78
@@ -319,7 +319,11 @@ Body
 │   │           ├── Accessory nerve (L)
 │   │           ├── Accessory nerve (R)
 │   │           ├── Facial nerve (L)
+│   │           │   ├── Geniculate ganglion (L)
+│   │           │   └── Greater petrosal nerve (L)
 │   │           ├── Facial nerve (R)
+│   │           │   ├── Geniculate ganglion (R)
+│   │           │   └── Greater petrosal nerve (R)
 │   │           ├── Glossopharyngeal nerve (L)
 │   │           ├── Glossopharyngeal nerve (R)
 │   │           ├── Hypoglossal nerve (L)
