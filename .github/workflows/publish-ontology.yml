@@ -46,7 +46,13 @@ jobs:
             echo "No OWL changes to commit"
           else
             git commit -m "Regenerate OWL files [automated]"
-            git push
+            n=0
+            until git pull --rebase origin main && git push; do
+              n=$((n + 1))
+              git rebase --abort 2>/dev/null || true
+              [ "$n" -ge 5 ] && exit 1
+              sleep $((n * 2))
+            done
           fi
 
       - name: Checkout BAP-Mouse-Head
@@ -70,8 +76,7 @@ jobs:
         run: |
           TAG="v$(date -u +%Y-%m-%d)"
           cd BAP-Mouse-Head
-          if git tag -l "$TAG" | grep -q .; then
-            # Append run number if tag already exists today
+          if git ls-remote --tags origin "refs/tags/${TAG}" | grep -q .; then
             TAG="${TAG}-${{ github.run_number }}"
           fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
@@ -93,7 +98,13 @@ jobs:
             echo "SKIP_TAG=true" >> "$GITHUB_ENV"
           else
             git commit -m "Update ontology from ontology-editor (${{ steps.tag.outputs.tag }}, ${{ steps.stats.outputs.count }} structures)"
-            git push
+            n=0
+            until git pull --rebase origin main && git push; do
+              n=$((n + 1))
+              git rebase --abort 2>/dev/null || true
+              [ "$n" -ge 5 ] && exit 1
+              sleep $((n * 2))
+            done
           fi
 
       - name: Create release tag

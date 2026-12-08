@@ -54,7 +54,13 @@ jobs:
             echo "📋 No changes to wiki"
           else
             git commit -m "📚 Auto-update wiki documentation [skip ci]"
-            git push
+            n=0
+            until git pull --rebase origin main && git push; do
+              n=$((n + 1))
+              git rebase --abort 2>/dev/null || true
+              [ "$n" -ge 5 ] && exit 1
+              sleep $((n * 2))
+            done
             echo "✅ Wiki updated successfully"
           fi
       

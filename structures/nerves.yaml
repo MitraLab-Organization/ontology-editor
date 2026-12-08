@@ -5,7 +5,7 @@ metadata:
   category: nerves
   description: Cranial nerves of the mouse head
   version: "1.0.0"
-  last_modified: "2026-01-08"
+  last_modified: "2026-12-08"
 
 structures:
   # ============================================================================
@@ -107,3 +107,27 @@ structures:
   name: Hypoglossal nerve (R)
   parent: BAP_0012006
   definition: Right twelfth cranial nerve, motor for tongue muscles
+- id: BAP_0099181
+  name: Greater petrosal nerve (L)
+  parent: BAP_0021974
+  definition: Left greater petrosal nerve; a parasympathetic branch of the facial nerve
+  synonyms:
+    - Nervus petrosus major (L)
+- id: BAP_0099182
+  name: Greater petrosal nerve (R)
+  parent: BAP_0021975
+  definition: Right greater petrosal nerve; a parasympathetic branch of the facial nerve
+  synonyms:
+    - Nervus petrosus major (R)
+- id: BAP_0099183
+  name: Geniculate ganglion (L)
+  parent: BAP_0021974
+  definition: Left geniculate ganglion; the sensory ganglion of the facial nerve
+  synonyms:
+    - Ganglion geniculi (L)
+- id: BAP_0099184
+  name: Geniculate ganglion (R)
+  parent: BAP_0021975
+  definition: Right geniculate ganglion; the sensory ganglion of the facial nerve
+  synonyms:
+    - Ganglion geniculi (R)
