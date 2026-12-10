@@ -2,7 +2,7 @@ metadata:
   category: regions
   description: Major body regions and organ system hierarchy
   version: 2.0.0
-  last_modified: '2026-12-08'
+  last_modified: '2026-12-10'
 structures:
 - id: BAP_0012000
   name: Body
@@ -1366,3 +1366,53 @@ structures:
   definition: Dense irregular connective tissue of the neck
   synonyms:
     - Dense irregular connective tissue
+
+# Spiral ligament and bony labyrinth
+- id: BAP_0099185
+  name: Ligamentum spirale cochleae (L)
+  parent: BAP_0099169
+  definition: Left spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct
+  synonyms:
+    - Spiral ligament of the cochlea (L)
+- id: BAP_0099186
+  name: Ligamentum spirale cochleae (R)
+  parent: BAP_0099169
+  definition: Right spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct
+  synonyms:
+    - Spiral ligament of the cochlea (R)
+- id: BAP_0099187
+  name: Bony labyrinth (L)
+  parent: BAP_0020603
+  definition: Left bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear
+  synonyms:
+    - Labyrinthus osseus (L)
+- id: BAP_0099188
+  name: Bony labyrinth (R)
+  parent: BAP_0020603
+  definition: Right bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear
+  synonyms:
+    - Labyrinthus osseus (R)
+
+# Rectus capitis lateralis
+- id: BAP_0099189
+  name: Rectus capitis lateralis (L)
+  parent: BAP_0099111
+  definition: Left rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head
+- id: BAP_0099190
+  name: Rectus capitis lateralis (R)
+  parent: BAP_0099111
+  definition: Right rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head
+
+# Semicircular duct
+- id: BAP_0099191
+  name: Ductus semicircularis (L)
+  parent: BAP_0021710
+  definition: Left semicircular duct; the membranous duct of the inner ear
+  synonyms:
+    - Semicircular duct (L)
+- id: BAP_0099192
+  name: Ductus semicircularis (R)
+  parent: BAP_0021711
+  definition: Right semicircular duct; the membranous duct of the inner ear
+  synonyms:
+    - Semicircular duct (R)
