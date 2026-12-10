@@ -1,26 +1,38 @@
 # Change History
 
-**Last Updated:** 2026-12-08 20:55:24 UTC
+**Last Updated:** 2026-12-10 20:00:03 UTC
 
-**Period:** Last 38 commits
+**Period:** Last 39 commits
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| **Total Commits** | 38 |
+| **Total Commits** | 39 |
 | **Active Contributors** | 2 |
-| Structure Changes | 28 |
+| Structure Changes | 29 |
 | Other Changes | 7 |
 | Update Changes | 2 |
 | Relationship Changes | 1 |
 
 ## Contributors
 
-- **Ken**: 35 commit(s)
+- **Ken**: 36 commit(s)
 - **Mivangod**: 3 commit(s)
 
 ## Recent Changes
+
+
+### 2026-12-10 (1 commits)
+
+#### 📦 Add spiral ligament, bony labyrinth, rectus capitis lateralis, and semicircular duct.
+
+*By Ken at 19:59 · [`19b9dab`](../../commit/19b9dab6d99895c6112f4c800574c21093afa3bb)*
+
+- ✏️ Modified 1 file(s)
+
+**Files changed:**
+- `structures/body_regions.yaml`
 
 
 ### 2026-12-08 (3 commits)

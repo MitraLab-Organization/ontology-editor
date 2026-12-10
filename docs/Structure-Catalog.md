@@ -1,13 +1,13 @@
 # Complete Structure Catalog
 
-**Total Structures:** 2,982
+**Total Structures:** 2,990
 
 This page lists all anatomical structures in the BAP ontology with complete details.
 
 ## Structures by System
 
 
-### Body Regions (325 structures)
+### Body Regions (333 structures)
 
 | ID | Name | Parent | Definition |
 |----|------|--------|------------|
@@ -34,6 +34,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021752` | **Basisphenoid (L)** | Neurocranium | Left basisphenoid bone; part of cranial base |
 | `BAP_0021753` | **Basisphenoid (R)** | Neurocranium | Right basisphenoid bone; part of cranial base |
 | `BAP_0012000` | **Body** | (root) | Root structure for the entire body |
+| `BAP_0099187` | **Bony labyrinth (L)** | Ear Cavities | Left bony labyrinth; the cavity in the petrous temporal bone that houses the inn... |
+| `BAP_0099188` | **Bony labyrinth (R)** | Ear Cavities | Right bony labyrinth; the cavity in the petrous temporal bone that houses the in... |
 | `BAP_0012004` | **Brain** | Head central nervous system | Central nervous system organ in the head |
 | `BAP_0021854` | **Buccinatorius (L)** | Muscles of facial expression | Left cheek muscle; compresses cheek |
 | `BAP_0021855` | **Buccinatorius (R)** | Muscles of facial expression | Right cheek muscle; compresses cheek |
@@ -78,6 +80,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0021817` | **Digastricus anterior (R)** | Muscles of facial expression | Right muscle that depresses mandible |
 | `BAP_0021856` | **Dilatator nasi (L)** | Muscles of facial expression | Left nasal dilator muscle; widens nostril |
 | `BAP_0021857` | **Dilatator nasi (R)** | Muscles of facial expression | Right nasal dilator muscle; widens nostril |
+| `BAP_0099191` | **Ductus semicircularis (L)** | Inner ear (L) | Left semicircular duct; the membranous duct of the inner ear |
+| `BAP_0099192` | **Ductus semicircularis (R)** | Inner ear (R) | Right semicircular duct; the membranous duct of the inner ear |
 | `BAP_0020603` | **Ear Cavities** | Head cavities and passages | Anatomical passages and spaces of the ear |
 | `BAP_0099112` | **Epaxial Neck muscles (dorsal ramus innervated)** | Neck muscles (spinal nerve innervated) | Deep back muscles of the neck innervated by dorsal rami of spinal nerves |
 | `BAP_0021754` | **Ethmoid (L)** | Neurocranium | Left ethmoid bone; forms part of nasal cavity and orbit |
@@ -107,12 +111,8 @@ This page lists all anatomical structures in the BAP ontology with complete deta
 | `BAP_0022028` | **Harderian gland (R)** | Lacrimal gland | Right gland located behind the eye; secretes lipids |
 | `BAP_0000001` | **Head** | Body | Head region of the mouse |
 | `BAP_0099170` | **Head brown adipose tissue** | Head connective tissue | Brown adipose tissue of the head |
-| `BAP_0020006` | **Head cavities and passages** | Head | Anatomical spaces and passages of the head |
-| `BAP_0020202` | **Head central nervous system** | Head nervous system | Central nervous system structures in the head |
-| `BAP_0099169` | **Head connective tissue** | Head | Connective tissues of the head |
-| `BAP_0099174` | **Head dense irregular connective tissue** | Head connective tissue | Dense irregular connective tissue of the head |
 
-*...and 225 more*
+*...and 233 more*
 
 ### Brain (2479 structures)
 

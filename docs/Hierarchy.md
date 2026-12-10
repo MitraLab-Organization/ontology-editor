@@ -18,6 +18,8 @@ Body
   - **Head** (`BAP_0000001`)
     - **Head cavities and passages** (`BAP_0020006`)
       - **Ear Cavities** (`BAP_0020603`)
+        - **Bony labyrinth (L)** (`BAP_0099187`)
+        - **Bony labyrinth (R)** (`BAP_0099188`)
         - **Eustachian tube (L)** (`BAP_0022011`)
         - **Eustachian tube (R)** (`BAP_0022012`)
         - **External acoustic meatus (L)** (`BAP_0021776`)
@@ -42,6 +44,8 @@ Body
       - **Head dense regular connective tissue** (`BAP_0099173`)
       - **Head loose connective tissue (areolar)** (`BAP_0099172`)
       - **Head white adipose tissue** (`BAP_0099171`)
+      - **Ligamentum spirale cochleae (L)** (`BAP_0099185`)
+      - **Ligamentum spirale cochleae (R)** (`BAP_0099186`)
     - **Head endocrine and exocrine system** (`BAP_0020005`)
       - **Lacrimal gland** (`BAP_0022024`)
         - **Extraorbital lacrimal gland (L)** (`BAP_0099083`)
@@ -593,7 +597,9 @@ Body
       - **Gustatory epithelium (L)** (`BAP_0021716`)
       - **Gustatory epithelium (R)** (`BAP_0021717`)
       - **Inner ear (L)** (`BAP_0021710`)
+        - **Ductus semicircularis (L)** (`BAP_0099191`)
       - **Inner ear (R)** (`BAP_0021711`)
+        - **Ductus semicircularis (R)** (`BAP_0099192`)
       - **Olfactory epithelium (L)** (`BAP_0021714`)
       - **Olfactory epithelium (R)** (`BAP_0021715`)
       - **Whisker barrels (L)** (`BAP_0021712`)
@@ -705,6 +711,8 @@ Body
             - **Scalenus ventralis (R)** (`BAP_0099130`)
           - **Omohyoideus (L)** (`BAP_0021934`)
           - **Omohyoideus (R)** (`BAP_0021935`)
+          - **Rectus capitis lateralis (L)** (`BAP_0099189`)
+          - **Rectus capitis lateralis (R)** (`BAP_0099190`)
           - **Sternohyoideus (L)** (`BAP_0021932`)
           - **Sternohyoideus (R)** (`BAP_0021933`)
           - **Sternothyroideus (L)** (`BAP_0021936`)
@@ -766,8 +774,8 @@ Body
 
 ## Hierarchy Statistics
 
-- **Leaf nodes** (no children): 2369
-- **Branch nodes** (has children): 613
+- **Leaf nodes** (no children): 2375
+- **Branch nodes** (has children): 615
 - **Root nodes**: 1
 
 
