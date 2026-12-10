@@ -18,7 +18,7 @@ Changes are validated automatically via GitHub Actions and generate OWL files fo
 <!-- STATS_START -->
 📊 **Ontology Statistics**
 ```
-├── Structures: 2982
+├── Structures: 2990
 ├── Hierarchy depth: 15 levels
 └── Relationships: 89
     ├── Innervated By: 78
@@ -45,6 +45,8 @@ Body
 ├── Head
 │   ├── Head cavities and passages
 │   │   ├── Ear Cavities
+│   │   │   ├── Bony labyrinth (L)
+│   │   │   ├── Bony labyrinth (R)
 │   │   │   ├── Eustachian tube (L)
 │   │   │   ├── Eustachian tube (R)
 │   │   │   ├── External acoustic meatus (L)
@@ -68,7 +70,9 @@ Body
 │   │   ├── Head dense irregular connective tissue
 │   │   ├── Head dense regular connective tissue
 │   │   ├── Head loose connective tissue (areolar)
-│   │   └── Head white adipose tissue
+│   │   ├── Head white adipose tissue
+│   │   ├── Ligamentum spirale cochleae (L)
+│   │   └── Ligamentum spirale cochleae (R)
 │   ├── Head endocrine and exocrine system
 │   │   ├── Lacrimal gland
 │   │   │   ├── Extraorbital lacrimal gland (L)
@@ -366,7 +370,9 @@ Body
 │   │   ├── Gustatory epithelium (L)
 │   │   ├── Gustatory epithelium (R)
 │   │   ├── Inner ear (L)
+│   │   │   └── Ductus semicircularis (L)
 │   │   ├── Inner ear (R)
+│   │   │   └── Ductus semicircularis (R)
 │   │   ├── Olfactory epithelium (L)
 │   │   ├── Olfactory epithelium (R)
 │   │   ├── Whisker barrels (L)
@@ -478,6 +484,8 @@ Body
 │   │   │   │   │   └── Scalenus ventralis (R)
 │   │   │   │   ├── Omohyoideus (L)
 │   │   │   │   ├── Omohyoideus (R)
+│   │   │   │   ├── Rectus capitis lateralis (L)
+│   │   │   │   ├── Rectus capitis lateralis (R)
 │   │   │   │   ├── Sternohyoideus (L)
 │   │   │   │   ├── Sternohyoideus (R)
 │   │   │   │   ├── Sternothyroideus (L)
